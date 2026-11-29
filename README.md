@@ -1,4 +1,8 @@
-![Thyago Higgins](https://raw.githubusercontent.com/ThyagoHiggins/ThyagoHiggins/main/hero.svg)
+<div align="center">
+  <img src="./hero.svg" alt="Thyago Higgins - Gestão Pública & Engenharia de Software" width="100%" />
+</div>
+
+<br/>
 
 ### 01. Trajetória & Atuação Dual
 
